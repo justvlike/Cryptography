@@ -1,0 +1,3 @@
+# Elliptic Curve Digital Signature Algorithm - ЭЦП на базе эллиптических прямых
+
+# Кривая - secp256k1
